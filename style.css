@@ -10,10 +10,12 @@ main {
     flex: 1;
 }
 
-nav {
+nav li{
     display: flex;
     font-size: 1em;
     background-color: palevioletred;
     border-radius: 1em;
     padding: 1em;
+    text-align: center;
+    list-style-type: none;
 }

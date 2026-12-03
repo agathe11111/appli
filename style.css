@@ -9,3 +9,11 @@ aside {
 main {
     flex: 1;
 }
+
+nav {
+    display: flex;
+    font-size: 10em;
+    background-color: palevioletred;
+    border-radius: 10px;
+    padding: 100px;
+}

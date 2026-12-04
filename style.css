@@ -51,3 +51,8 @@ nav li{
     margin-bottom: 0;
     flex: 1;
 }
+
+a {
+    color: black;
+    text-decoration: none;
+}

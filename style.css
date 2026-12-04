@@ -6,6 +6,7 @@ body {
 
 .contenu {
     display: flex;
+    min-height: calc(100vh - 5em);
 }
 
 header {
@@ -17,6 +18,7 @@ aside {
     background-color: white;
     padding: 1em;
     width: 20em;
+    flex-shrink: 0;
 }
 
 main {
@@ -27,13 +29,15 @@ nav ul {
     display: flex;
     padding: 0;
     gap: 1em;
+    list-style-type: none;
 }
 
 nav li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-size: 1em;
     background-color: palevioletred;
     border-radius: 1em;
     padding: 1em;
-    text-align: center;
-    list-style-type: none;
 }

@@ -6,18 +6,19 @@ body {
 
 .contenu {
     display: flex;
-    min-height: calc(100vh - 5em);
+    min-height: 100vh;
 }
 
 header {
     background-color: white;
-    padding: 1em;
+    box-sizing: border-box;
+    height: 5em;
 }
 
 aside {
-    background-color: white;
+    background-color: palegoldenrod;
     padding: 1em;
-    width: 20em;
+    width: 10em;
     flex-shrink: 0;
 }
 
@@ -25,11 +26,17 @@ main {
     flex: 1;
 }
 
+nav {
+    height: 100%;
+}
+
 nav ul {
     display: flex;
     padding: 0;
-    gap: 1em;
+    margin: 0;
     list-style-type: none;
+    align-items: stretch;
+    height: 100%;
 }
 
 nav li{
@@ -38,6 +45,9 @@ nav li{
     justify-content: center;
     font-size: 1em;
     background-color: palevioletred;
-    border-radius: 1em;
-    padding: 1em;
+    border-radius: 1em 1em 0 0;
+    padding: 1em 2em;
+    margin: 0.5em;
+    margin-bottom: 0;
+    flex: 1;
 }

@@ -1,3 +1,7 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -7,8 +11,7 @@ body {
 /* Onglets */
 header {
     background-color: white;
-    box-sizing: border-box;
-    height: 5em;
+    height: 5rem;
 }
 
 nav {
@@ -28,12 +31,13 @@ nav li{
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 1.5em;
+    font-size: 1.5rem;
     background-color: palevioletred;
-    border-radius: 0.75em 0.75em 0 0;
-    margin: 0.5em;
+    border-radius: 0.75rem 0.75rem 0 0;
+    margin: 0.5rem;
     margin-bottom: 0;
     flex: 1;
+    min-width: 0; /*évite que un onglet soit trop grand à cause du texte */
 }
 
 a {
@@ -44,28 +48,43 @@ a {
 /* structure page */
 .asidemain {
     display: flex;
-    min-height: 100vh;
+    height: calc(100dvh - 5rem); /*100 dvh = hauteur écran et 5rem = hauteur onglets */
 }
 
 aside {
     background-color: palegoldenrod;
-    padding: 1em;
-    width: 10em;
+    padding: 1rem;
+    width: clamp(9rem, 18vw, 14rem); /* donne une largeur qui s'adapte mais avec un min et max*/
     flex-shrink: 0;
 }
 
 main {
     flex: 1;
+    min-width: 0;
+    overflow-x: auto; /*permet de faire défiler le calendrier horizontalement si l'écran est trop petit*/
 }
 
 /* emploi du temps */
 .emploi-du-temps{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    height: 100%;
+    min-height: 35rem;
+    min-width: 40rem;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    grid-template-rows: repeat(17, minmax(0, 1fr));
 }
 
 .jour{
+    font-size: 1.2rem;
     margin: 0;
-    border: 2px black solid;
+    border: 1px black solid;
     text-align: center;
+    padding: 0.6rem;
+}
+
+ .heures{
+    border: 1px solid #ddddddb3;
+    text-align: center;
+    padding: 0.6rem 0;
+    grid-column: 1;
 }
